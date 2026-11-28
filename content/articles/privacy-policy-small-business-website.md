@@ -6,8 +6,6 @@ slug: "privacy-policy-small-business-website"
 category: "costs-and-planning"
 primaryKeyword: "does my website need a privacy policy uk"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-11-28"
 related: ["do-i-need-a-cookie-banner", "business-email-with-your-own-domain"]
 faq:
   - q: "Do I need a privacy policy if my website only has a contact form?"
@@ -16,6 +14,8 @@ faq:
     a: "It's not a good idea. Another business's policy describes what they do with data, not what you do. The ICO offers free tools to help small organisations write their own privacy notice."
   - q: "Do small businesses have to pay the ICO a data protection fee?"
     a: "Many do. Organisations that process personal information usually need to pay a yearly data protection fee unless they're exempt. The ICO has a short self-assessment on its website to check whether you need to pay and how much."
+published: "2026-11-28"
+updated: "2026-11-28"
 ---
 Most small business websites have a contact form. Name, email, phone number, message.
 
