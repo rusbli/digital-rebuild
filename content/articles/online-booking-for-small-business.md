@@ -6,8 +6,6 @@ slug: "online-booking-for-small-business"
 category: "costs-and-planning"
 primaryKeyword: "online booking system for small business uk"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-11-29"
 related: ["small-business-website-cost-uk", "wix-squarespace-or-custom-website", "privacy-policy-small-business-website"]
 faq:
   - q: "Do I need online booking on my website?"
@@ -16,6 +14,8 @@ faq:
     a: "Usually, yes. Most booking tools can be added with a button or link, or embedded into a page. Check the tool works well on mobile and matches your site before committing."
   - q: "Do booking tools charge fees?"
     a: "Many do, either as a monthly subscription, a fee per booking, or a percentage of payments taken. Check the current pricing and any payment fees on the provider's own website before choosing."
+published: "2026-11-29"
+updated: "2026-11-29"
 ---
 How many times a week does your phone ring with someone wanting to book?
 
