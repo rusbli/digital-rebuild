@@ -6,8 +6,6 @@ slug: "builder-website-what-to-include"
 category: "more-enquiries"
 primaryKeyword: "builder website"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-11-29"
 related: ["services-page-that-gets-enquiries", "about-page-for-small-business", "should-you-show-prices-on-your-website"]
 faq:
   - q: "What should a builder's website include?"
@@ -16,6 +14,8 @@ faq:
     a: "Exact prices are rarely possible for building work, but typical ranges, cost factors or example projects help customers know whether their budget is realistic before they get in touch."
   - q: "How do builders get more enquiries from their website?"
     a: "Show finished projects in detail, explain your process so customers feel in safe hands, answer cost questions honestly, and make it easy to book a visit. Make sure your Google Business Profile matches your website, too."
+published: "2026-11-29"
+updated: "2026-11-29"
 ---
 For a builder, a website isn't usually where the first contact happens. Most bigger jobs still come from word of mouth: a neighbour's extension, a friend's recommendation, your van parked outside.
 
