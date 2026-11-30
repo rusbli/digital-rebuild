@@ -6,8 +6,6 @@ slug: "location-pages-for-every-town"
 category: "getting-found"
 primaryKeyword: "do i need a page for every town"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-11-30"
 related: ["how-to-show-up-in-near-me-searches", "services-page-that-gets-enquiries", "google-search-console-for-small-business"]
 faq:
   - q: "Do location pages help with local SEO?"
@@ -16,6 +14,8 @@ faq:
     a: "Only as many as you can make genuinely different and useful. For many local businesses, that's a handful for the main towns where you actually work and have something specific to say."
   - q: "What should go on a location page?"
     a: "Real information about your work in that area: jobs you've done there, how quickly you can get there, any local factors that affect the work, reviews from customers there, and the services you offer locally."
+published: "2026-11-30"
+updated: "2026-11-30"
 ---
 You cover Barry. And Penarth. And Dinas Powys, Llantwit Major, Cowbridge, Sully, Rhoose and half of Cardiff.
 
