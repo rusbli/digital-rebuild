@@ -6,8 +6,6 @@ slug: "contact-form-that-gets-filled-in"
 category: "more-enquiries"
 primaryKeyword: "website contact form best practice"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-11-30"
 related: ["website-not-getting-enquiries", "privacy-policy-small-business-website", "services-page-that-gets-enquiries"]
 faq:
   - q: "How many fields should a contact form have?"
@@ -16,6 +14,8 @@ faq:
     a: "Common causes are form emails landing in spam, the form sending to an old address, or the form breaking after a website update. Send yourself a test message regularly and check your spam folder."
   - q: "Should I use a contact form or just show my email address?"
     a: "Both is usually best. Some people prefer to call, some to email and some to fill in a form. Showing your phone number and email address alongside a short form gives everyone an easy option."
+published: "2026-11-30"
+updated: "2026-11-30"
 ---
 Someone has read your website. They like what they see. They decide to get in touch.
 
