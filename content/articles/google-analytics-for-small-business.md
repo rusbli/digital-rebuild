@@ -6,8 +6,6 @@ slug: "google-analytics-for-small-business"
 category: "getting-found"
 primaryKeyword: "google analytics for small business"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-01"
 related: ["google-search-console-for-small-business", "website-not-getting-enquiries", "do-i-need-a-cookie-banner"]
 faq:
   - q: "Is Google Analytics free for small businesses?"
@@ -16,6 +14,8 @@ faq:
     a: "Enquiries. Set up tracking for form submissions and phone number clicks, so you can see how many visitors actually get in touch, and which pages and sources they came from."
   - q: "Do I need cookie consent for Google Analytics?"
     a: "It depends on how it's set up and how the data is used. UK rules changed in 2026 to add an exception for some statistical analytics, with conditions. Check the ICO's guidance on storage and access technologies against your own set-up."
+published: "2026-12-01"
+updated: "2026-12-01"
 ---
 You open Google Analytics. There are dozens of reports, hundreds of numbers and a sidebar full of menus.
 
