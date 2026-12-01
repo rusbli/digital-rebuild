@@ -6,8 +6,6 @@ slug: "website-care-plan-cost"
 category: "costs-and-planning"
 primaryKeyword: "website maintenance cost uk"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-01"
 related: ["small-business-website-cost-uk", "who-owns-my-website", "how-fast-should-a-website-load"]
 faq:
   - q: "Do I need a website maintenance plan?"
@@ -16,6 +14,8 @@ faq:
     a: "Typically: software and security updates, backups, monitoring that the site is online, a set amount of small changes each month, and help when something goes wrong. Make sure the plan lists exactly what's covered."
   - q: "Can I cancel a website care plan?"
     a: "You should be able to. Before signing up, check the notice period and what happens to your website if you stop paying. Your site shouldn't go offline just because you end a support plan, unless the hosting is part of it and you've agreed that."
+published: "2026-12-01"
+updated: "2026-12-01"
 ---
 "It's £X a month for maintenance."
 
