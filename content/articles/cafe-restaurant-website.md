@@ -6,8 +6,6 @@ slug: "cafe-restaurant-website"
 category: "more-enquiries"
 primaryKeyword: "cafe website"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-02"
 related: ["online-booking-for-small-business", "how-to-show-up-in-near-me-searches", "how-fast-should-a-website-load"]
 faq:
   - q: "What should a café website include?"
@@ -16,6 +14,8 @@ faq:
     a: "Usually not. PDF menus can be slow and awkward to read on a phone. A menu written as a normal web page loads faster, is easier to read, and can be found by Google."
   - q: "Should I show my food hygiene rating on my website?"
     a: "It's a good way to build trust. In Wales, food businesses must display their rating at their premises, and the Food Standards Agency's ratings website lets customers check any business's rating."
+published: "2026-12-02"
+updated: "2026-12-02"
 ---
 Think about why someone visits a café or restaurant website.
 
