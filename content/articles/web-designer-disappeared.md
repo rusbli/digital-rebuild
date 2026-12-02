@@ -6,8 +6,6 @@ slug: "web-designer-disappeared"
 category: "costs-and-planning"
 primaryKeyword: "web designer disappeared"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-02"
 related: ["who-owns-my-website", "website-care-plan-cost", "choosing-a-domain-name-uk"]
 faq:
   - q: "What should I do if my web designer won't respond?"
@@ -16,6 +14,8 @@ faq:
     a: "Possibly, but it can be harder. Registrars have processes for disputes, and outcomes usually depend on evidence. Start by contacting the registrar, explaining the situation, and providing business records that show the domain is used by your business."
   - q: "Will my website go offline if my web designer disappears?"
     a: "Not necessarily straight away, but it may when the hosting or domain renewal is due and nobody pays. That's why it's important to find out renewal dates and regain access as early as possible."
+published: "2026-12-02"
+updated: "2026-12-02"
 ---
 You need a small change to your website. New prices, a new phone number, a photo that needs swapping. You email your web designer. No reply.
 
