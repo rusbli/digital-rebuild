@@ -6,8 +6,6 @@ slug: "photos-for-your-website-with-a-phone"
 category: "more-enquiries"
 primaryKeyword: "how to take photos for your website"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-03"
 related: ["how-fast-should-a-website-load", "builder-website-what-to-include", "about-page-for-small-business"]
 faq:
   - q: "Can I use phone photos on my business website?"
@@ -16,6 +14,8 @@ faq:
     a: "Use them sparingly, if at all. Customers often recognise stock images, and they make your business look less real. A slightly imperfect photo of your actual work builds more trust."
   - q: "What size should photos be for a website?"
     a: "Resize them to roughly the size they'll be displayed, often around 1,200 to 2,000 pixels wide for a large image, and save them in a web-friendly format like WebP. Photos straight from a phone are usually much larger than needed and slow pages down."
+published: "2026-12-03"
+updated: "2026-12-03"
 ---
 A stock photo of a smiling man in a hard hat. A glossy kitchen that obviously isn't in Barry. A handshake in front of a laptop.
 
