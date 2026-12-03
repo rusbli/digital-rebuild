@@ -6,8 +6,6 @@ slug: "local-business-directories-uk"
 category: "getting-found"
 primaryKeyword: "free business directories uk"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-03"
 related: ["how-to-show-up-in-near-me-searches", "location-pages-for-every-town", "google-business-profile-for-trades"]
 faq:
   - q: "Do business directories help with Google?"
@@ -16,6 +14,8 @@ faq:
     a: "Only if you can see real customers coming from that directory. Start with free listings, track where enquiries come from, and pay only for directories that clearly bring in work."
   - q: "What information should I put on directory listings?"
     a: "Your business name, phone number, website, address or service area, and a short description, exactly matching your Google Business Profile and website. Consistency matters more than the number of listings."
+published: "2026-12-03"
+updated: "2026-12-03"
 ---
 Once you've got a website and a Google Business Profile, you'll start getting calls and emails offering to list you in directories.
 
