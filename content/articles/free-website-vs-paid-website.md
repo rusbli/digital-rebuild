@@ -6,8 +6,6 @@ slug: "free-website-vs-paid-website"
 category: "costs-and-planning"
 primaryKeyword: "free website for small business uk"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-04"
 related: ["wix-squarespace-or-custom-website", "choosing-a-domain-name-uk", "small-business-website-cost-uk"]
 faq:
   - q: "Can a small business get a website for free?"
@@ -16,6 +14,8 @@ faq:
     a: "Not automatically. Google ranks pages on how useful and relevant they are. But free plans can limit what you can change, and a web address on someone else's domain can make it harder to build a recognisable presence."
   - q: "When should I upgrade from a free website?"
     a: "When you want your own domain name, want to remove the builder's branding, need features the free plan doesn't include, or when your website starts bringing in work and is worth investing in."
+published: "2026-12-04"
+updated: "2026-12-04"
 ---
 "Why would I pay for a website when I can get one free?"
 
