@@ -6,8 +6,6 @@ slug: "page-titles-and-meta-descriptions"
 category: "getting-found"
 primaryKeyword: "how to write a title tag"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-04"
 related: ["google-search-console-for-small-business", "services-page-that-gets-enquiries", "location-pages-for-every-town"]
 faq:
   - q: "How long should a page title be?"
@@ -16,6 +14,8 @@ faq:
     a: "Google uses page content mainly to create snippets and may use the meta description if it describes the page well. Its value is mostly in persuading people to click, rather than in rankings."
   - q: "Why does Google show a different title from the one I wrote?"
     a: "Google sometimes rewrites title links when it thinks another title better describes the page, for example if your title is vague, too long or doesn't match the page. Clear, accurate titles are more likely to be used as written."
+published: "2026-12-04"
+updated: "2026-12-04"
 ---
 When your website appears in Google, a searcher sees two things: a blue title and a short description underneath.
 
