@@ -4,9 +4,17 @@ declare(strict_types=1);
 const CONTACT_RECIPIENT = 'hello@digitalrebuild.co.uk';
 const CONTACT_SENDER = 'hello@digitalrebuild.co.uk';
 
+const ALLOWED_RETURN_PATHS = ['/', '/ai-agents/'];
+
+function return_path(): string
+{
+    $requested = field('return_to');
+    return in_array($requested, ALLOWED_RETURN_PATHS, true) ? $requested : '/';
+}
+
 function redirect_to_form(string $result): void
 {
-    header('Location: /?form=' . rawurlencode($result) . '#contact', true, 303);
+    header('Location: ' . return_path() . '?form=' . rawurlencode($result) . '#contact', true, 303);
     exit;
 }
 
@@ -38,6 +46,8 @@ $businessName = clean_header_value(field('business_name'));
 $email = clean_header_value(field('email'));
 $phone = clean_header_value(field('phone'));
 $currentWebsite = field('current_website');
+$enquiryType = clean_header_value(field('enquiry_type'));
+$servicePackage = clean_header_value(field('service_package'));
 $message = field('message');
 
 $valid = $name !== ''
@@ -48,6 +58,8 @@ $valid = $name !== ''
     && strlen($email) <= 254
     && strlen($phone) <= 50
     && strlen($currentWebsite) <= 500
+    && strlen($enquiryType) <= 50
+    && strlen($servicePackage) <= 150
     && $message !== ''
     && strlen($message) <= 5000;
 
@@ -59,19 +71,27 @@ if (!$valid) {
     redirect_to_form('error');
 }
 
-$subject = 'Website enquiry from ' . $name;
-$body = implode("\r\n", [
-    'New website check request',
+$isAiEnquiry = $enquiryType === 'ai-agents';
+$subject = ($isAiEnquiry ? 'AI Agent enquiry from ' : 'Website enquiry from ') . $name;
+$bodyLines = [
+    $isAiEnquiry ? 'New AI workflow check request' : 'New website check request',
     '-------------------------',
     'Name: ' . $name,
     'Business: ' . $businessName,
     'Email: ' . $email,
     'Phone: ' . ($phone !== '' ? $phone : 'Not provided'),
-    'Current website: ' . ($currentWebsite !== '' ? $currentWebsite : 'Not provided'),
-    '',
-    'Message:',
-    $message,
-]);
+];
+
+if ($servicePackage !== '') {
+    $bodyLines[] = 'Interested in: ' . $servicePackage;
+}
+
+$bodyLines[] = 'Current website: ' . ($currentWebsite !== '' ? $currentWebsite : 'Not provided');
+$bodyLines[] = '';
+$bodyLines[] = 'Message:';
+$bodyLines[] = $message;
+
+$body = implode("\r\n", $bodyLines);
 
 $headers = [
     'From: Digital Rebuild Website <' . CONTACT_SENDER . '>',

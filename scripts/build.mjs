@@ -98,6 +98,7 @@ ${json(schema)}
       <a href="/" class="logo">${LOGO(28, 'var(--accent)')}Digital Rebuild</a>
       <nav class="site-nav" aria-label="Primary navigation">
         <a href="/#services">Services</a>
+        <a href="/ai-agents/">AI Agents</a>
         <a href="/#pricing">Pricing</a>
         <a href="/blog/" aria-current="${canonical.endsWith('/blog/') ? 'page' : 'false'}">Guides</a>
         <a href="/#contact">Contact</a>
@@ -110,10 +111,11 @@ ${body}
     <div class="wrap site-footer__inner">
       <div>
         <p class="logo logo--footer">${LOGO(24, '#01696f')}Digital Rebuild</p>
-        <p>Modern websites for UK small businesses. Based in Barry, South Wales, serving the Vale of Glamorgan, Cardiff and UK remote clients.</p>
+        <p>Modern websites and private AI agents for UK small businesses. Based in Barry, South Wales, serving the Vale of Glamorgan, Cardiff and UK remote clients.</p>
       </div>
       <ul>
         <li><a href="/#services">Services</a></li>
+        <li><a href="/ai-agents/">Private AI Agents</a></li>
         <li><a href="/#pricing">Pricing</a></li>
         <li><a href="/blog/">Guides</a></li>
         <li><a href="/#contact">Free website check</a></li>
@@ -250,9 +252,15 @@ mkdirSync(join(OUT, 'blog'), { recursive: true });
 writeFileSync(join(OUT, 'blog', 'index.html'), indexPage(pages));
 
 const live = pages.filter((a) => a.kind === 'article');
-const homeLastmod = readFileSync(join(ROOT, 'site/sitemap.xml'), 'utf8').match(/<lastmod>([^<]+)<\/lastmod>/)?.[1];
+const staticSitemap = readFileSync(join(ROOT, 'site/sitemap.xml'), 'utf8');
+const staticUrls = [...staticSitemap.matchAll(/<url>([\s\S]*?)<\/url>/g)]
+  .map((m) => ({
+    loc: m[1].match(/<loc>([^<]+)<\/loc>/)?.[1]?.trim(),
+    lastmod: m[1].match(/<lastmod>([^<]+)<\/lastmod>/)?.[1]?.trim(),
+  }))
+  .filter((u) => u.loc);
 const urls = [
-  { loc: `${SITE}/`, lastmod: homeLastmod },
+  ...(staticUrls.length ? staticUrls : [{ loc: `${SITE}/` }]),
   ...(live.length ? [{ loc: `${SITE}/blog/`, lastmod: live[0].updated }] : []),
   ...live.map((a) => ({ loc: `${SITE}/blog/${a.slug}/`, lastmod: a.updated })),
 ];

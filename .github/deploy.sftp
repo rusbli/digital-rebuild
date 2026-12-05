@@ -1,4 +1,5 @@
 -mkdir /public/blog
+-mkdir /public/ai-agents
 put -r dist/* /public/
 put dist/index.html /public/index.html
 put dist/llms.txt /public/llms.txt

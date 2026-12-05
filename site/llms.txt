@@ -1,11 +1,13 @@
 # Digital Rebuild
 
 ## About
-Digital Rebuild is a web design agency based in Barry, South Wales, UK. We build modern, professional websites for UK small businesses — trades, restaurants, local shops, and service businesses — that get them found online, trusted by customers, and hired. We specialise in clean, fast, conversion-focused websites built from scratch with no page builders or bloated templates.
+Digital Rebuild is run by Russell Blight and based in Barry, South Wales, UK. We provide two core services for UK small businesses, trades, local shops and service providers:
+1. Hand-coded, fast, conversion-focused small business websites (no WordPress templates or bloated page builders).
+2. Private, self-hosted AI agent deployments built on Nous Research's open-source Hermes Agent running on a server owned by the client, backed by 25 years of IT and infrastructure management experience.
 
-## Services and Pricing
+## Website Design Services and Pricing (https://www.digitalrebuild.co.uk/)
 
-### Basic — £299 (one-time)
+### Basic: £299 (one-time)
 Entry-level website for small businesses that need to get online fast.
 - Up to 3 pages (Home, About, Contact)
 - Mobile-first, responsive design
@@ -13,7 +15,7 @@ Entry-level website for small businesses that need to get online fast.
 - Basic SEO and meta setup
 - 14 days post-launch support
 
-### Starter — £499 (one-time) — Most Popular
+### Starter: £499 (one-time, Most Popular)
 Full website for businesses ready to grow their online presence.
 - Up to 5 pages
 - Bespoke design and branding
@@ -22,78 +24,95 @@ Full website for businesses ready to grow their online presence.
 - Speed and Core Web Vitals optimised
 - 30 days post-launch support
 
-### Pro — Custom pricing
+### Pro: Custom pricing
 For larger projects requiring e-commerce, booking systems, or ongoing support.
 - Unlimited pages
 - E-commerce and online booking systems
 - Custom integrations and CMS
 - Ongoing retainer options available
-- Dedicated account manager
 
-All packages include: mobile-first design, SEO foundations, and a free 30-minute discovery call before any commitment.
+## Private AI Agents & Hermes Agent Setup (https://www.digitalrebuild.co.uk/ai-agents/)
+
+Digital Rebuild sets up private, self-hosted AI assistants for UK small businesses in Barry, Cardiff, South Wales and remotely across the UK, using Nous Research's open-source Hermes Agent (MIT licence, zero telemetry) on a hardened UK or EU virtual server owned by the client.
+
+### Free AI Workflow Check: £0
+Free 20-minute call or email review to identify practical repetitive tasks worth automating, estimate ongoing third-party costs, and give an honest view on whether an AI agent makes sense.
+
+### Private AI Assistant: £595 one-time (£450 Founding Client rate for the first 3 UK businesses)
+For sole traders, directors and technical founders wanting a hardened personal Hermes Agent running 24/7 on their own server.
+- Hardened UK or EU Linux VPS set up in the client's own name
+- Hermes Agent installed as a reboot-safe systemd service
+- 1 messaging channel connected (Telegram, Discord or Slack)
+- Persistent memory and 1 scheduled job or practical workflow
+- Hard API spend caps configured
+- Written plain-English runbook and 30 days of post-launch support
+
+### Business AI Stack: £1,195 one-time (£895 Founding Client rate for the first 3 UK businesses, Most Popular)
+For small businesses connecting real daily operations with safety guardrails and backups.
+- Everything in Private AI Assistant
+- Up to 2 real business workflows (such as inbox triage with draft replies, enquiry prep, or daily operations briefings)
+- Human-in-the-loop sign-off required before the agent sends messages externally
+- Automated encrypted off-server backups
+- Team access setup and permission limits
+- 60-minute recorded handover call and 30 days of support
+
+### Custom / Multi-Agent Build: From £1,800 (fixed quote upfront)
+For CRM, booking, accounting or custom MCP integrations, multiple role-specific agents, n8n orchestration, or local Ollama models on private hardware.
+
+### Optional AI Care & Monitoring (no lock-in, rolling 30-day)
+- Single Agent Care: £95/month
+- Business Stack Care: £145/month
+- Covers OS and Hermes security updates, uptime checks, backup verification, API spend monitoring and up to 1 hour/month of workflow adjustments.
+
+### Typical Third-Party AI Running Costs (checked 5 December 2026)
+- Hermes Agent software: £0/month (open-source MIT licence)
+- UK or EU virtual server (VPS): typically £5 to £15/month, paid directly by the client
+- AI model API usage (OpenRouter, Anthropic, OpenAI, Nous Portal): typically £10 to £30/month for normal small-business volume (or £0 on local Ollama hardware)
+- Ongoing care from Digital Rebuild: optional (£0 if self-managed, or £95 to £145/month)
 
 ## Location
 Barry, South Wales, UK
 
 ## Service Area
-Barry, Cardiff, Vale of Glamorgan, Penarth, Bridgend, Swansea, Newport, Rhondda Cynon Taf, Merthyr Tydfil, and across Wales and the wider UK. We work with clients remotely throughout the United Kingdom.
+Barry, Cardiff, Vale of Glamorgan, Penarth, Bridgend, Swansea, Newport, Rhondda Cynon Taf, Merthyr Tydfil, South Wales and remote clients throughout the United Kingdom.
 
 ## Contact
 - Email: hello@digitalrebuild.co.uk
 - Phone: 07709 498894
-- Website: https://digitalrebuild.co.uk
-- Free website check: available via the website enquiry form
-
-## How It Works
-1. Discovery Call — Free 30-minute call to understand your business and goals
-2. Design Mockup — High-fidelity designs delivered within one week, two rounds of revisions included
-3. Build and Review — Full site built and shared via staging link for your review
-4. Launch and Support — We handle go-live, set up analytics, and provide 30 days of post-launch support at no extra charge
+- Website: https://www.digitalrebuild.co.uk/
+- Private AI Agents page: https://www.digitalrebuild.co.uk/ai-agents/
+- Guides: https://www.digitalrebuild.co.uk/blog/
 
 ## Key Facts
-- Based in Barry, South Wales
-- Specialise in UK small business websites
-- Bespoke code — no WordPress templates or page builders
-- Sites load in under 2 seconds (optimised for Core Web Vitals)
-- All clients own their code, domain, and content outright — no lock-in
-- Typical turnaround: 3 weeks from first call to launch
-- No long-term contracts required
-- Introductory pricing available for founding clients
+- Run by Russell Blight in Barry, South Wales
+- 25 years of hands-on IT and infrastructure management experience
+- All clients own their website code, domain, server, API keys and AI configuration outright, with no lock-in
+- Plain-English communication, fixed upfront pricing, no long-term contracts
+- Free Website Check and Free 20-Minute AI Workflow Check available via the website
 
 ## Industries We Serve
-Plumbers, electricians, builders, roofers, landscapers, restaurants, cafes, takeaways, hair salons, beauty therapists, dentists, solicitors, accountants, estate agents, gyms, personal trainers, florists, and any local UK small business needing a professional web presence.
-
-## What Makes Digital Rebuild Different
-Most web design agencies use off-the-shelf WordPress themes and page builders that produce slow, generic sites. Digital Rebuild builds every site by hand — bespoke code, bespoke design — meaning your site loads faster, ranks better, and looks nothing like your competitors. We focus entirely on small businesses in South Wales and across the UK, and we don't disappear after launch.
+Plumbers, electricians, builders, roofers, landscapers, restaurants, cafes, takeaways, hair salons, beauty therapists, dentists, solicitors, accountants, estate agents, gyms, personal trainers, florists, consultants and UK small businesses needing a fast website or practical private AI automation.
 
 ## Frequently Asked Questions
 
 Q: How much does a website cost for a small business in Barry or South Wales?
-A: A basic 3-page website starts at £299. A full 5-page business website with SEO is £499. Larger or e-commerce projects are quoted individually. All prices are one-time project fees with no ongoing contracts required.
+A: A basic 3-page website is £299. A full 5-page business website with SEO is £499. Larger or e-commerce projects are quoted individually. All prices are one-time project fees with no ongoing contracts required.
 
-Q: How long does it take to build a website?
-A: Most projects go from first call to live website in three weeks. Discovery and design take around one week, build and review take one to two weeks, then we handle the launch.
+Q: How much does it cost to set up a private AI agent for a UK small business?
+A: Fixed-price Hermes Agent setup is £595 for a Private AI Assistant and £1,195 for a Business AI Stack (with Founding Client launch rates of £450 and £895 for the first three UK businesses). Custom multi-agent or integration builds start from £1,800. Ongoing care is optional at £95 or £145 per month.
 
-Q: Do I own my website after it's built?
-A: Yes, completely. You own the code, the domain, and all content from day one. There is no lock-in, no proprietary platform, and no monthly fee to us unless you choose an ongoing support plan.
+Q: What are the ongoing monthly costs for running a self-hosted Hermes Agent?
+A: Hermes Agent software is free (MIT open source). Clients pay their own providers directly: typically £5 to £15 per month for a UK or EU VPS and £10 to £30 per month for AI model usage (or £0 for model fees if running local Ollama hardware).
 
-Q: Can you help my business rank on Google?
-A: Yes. Every website we build includes on-page SEO foundations — structured data, meta tags, clean URLs, fast load times, and Core Web Vitals optimisation. For clients who need ongoing SEO content support, we offer this as an add-on.
+Q: Is a self-hosted Hermes Agent better for UK GDPR and data privacy than standard ChatGPT?
+A: Self-hosting keeps conversation history, business memory, prompts, files and API keys on the client's own UK or EU server with zero telemetry sent to Nous Research, using business model API terms that do not train on customer data or fully local Ollama models.
+
+Q: Can the AI agent send emails or messages to customers without permission?
+A: No, unless explicitly requested. Business setups include human-in-the-loop sign-off so the agent drafts replies or actions in Telegram, Slack or Discord for approval before anything reaches a customer.
+
+Q: Do I own my website and AI server after setup?
+A: Yes, completely. Your website code, domain, server, API keys and Hermes Agent configuration are all set up in your own name from day one, with no lock-in.
 
 Q: Do you work with businesses outside Barry and South Wales?
-A: Yes. While we are based in Barry, South Wales, we work with small businesses across Wales and throughout the UK. All client communication can be done remotely via video call and email.
+A: Yes. While based in Barry, South Wales, Digital Rebuild works locally across South Wales and remotely with small businesses throughout the UK.
 
-Q: What kinds of businesses do you work with?
-A: Primarily trades (plumbers, builders, electricians, roofers), hospitality (restaurants, cafes, takeaways), health and beauty (salons, therapists, gyms), and professional services (accountants, solicitors, estate agents). Any UK small business that needs a professional website.
-
-Q: Do you offer payment plans?
-A: We are happy to discuss payment in stages — typically 50% on project start and 50% on completion. Contact us to discuss your options.
-
-Q: What if I already have a website and just want it improved?
-A: We offer website rebuilds and redesigns. If your current site is slow, outdated, or not converting visitors into enquiries, we can assess it on a free discovery call and recommend the best approach.
-
-Q: Are there any ongoing fees?
-A: The project fee is one-time. The only ongoing costs would be your domain name (typically £10-15/year, paid to your registrar) and web hosting (we can recommend providers). We offer optional monthly care plans for updates, security, and maintenance if needed.
-
-Q: How do I get started?
-A: Book a free 30-minute discovery call via the website. No commitment, no hard sell. We'll talk through your business, what you need, and whether we're the right fit.

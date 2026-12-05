@@ -73,3 +73,8 @@ jobs:
         run: |
           curl --fail --location --silent --show-error --retry 5 --retry-delay 3 \
             --output /dev/null "https://www.digitalrebuild.co.uk/blog/?deployment=${GITHUB_SHA}"
+
+      - name: Verify live AI agents page
+        run: |
+          curl --fail --location --silent --show-error --retry 5 --retry-delay 3 \
+            --output /dev/null "https://www.digitalrebuild.co.uk/ai-agents/?deployment=${GITHUB_SHA}"
