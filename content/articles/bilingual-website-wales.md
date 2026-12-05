@@ -6,8 +6,6 @@ slug: "bilingual-website-wales"
 category: "costs-and-planning"
 primaryKeyword: "bilingual website wales"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-05"
 related: ["choosing-a-domain-name-uk", "about-page-for-small-business", "small-business-homepage-what-to-include"]
 faq:
   - q: "Do private businesses in Wales have to have a Welsh website?"
@@ -16,6 +14,8 @@ faq:
     a: "Yes. The Welsh Government's Helo Blod service offers free translation for businesses and charities, up to 500 words a month, according to Business Wales."
   - q: "How should a bilingual website be structured?"
     a: "The clearest approach is usually a full version of each page in each language, with a language switch at the top. If you can't translate everything, start with key pages and elements, and make it clear which content is available in which language."
+published: "2026-12-05"
+updated: "2026-12-05"
 ---
 If you run a business in Wales, you've probably wondered about Welsh on your website.
 
