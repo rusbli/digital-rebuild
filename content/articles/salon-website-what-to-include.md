@@ -6,8 +6,6 @@ slug: "salon-website-what-to-include"
 category: "more-enquiries"
 primaryKeyword: "salon website"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-05"
 related: ["online-booking-for-small-business", "photos-for-your-website-with-a-phone", "should-you-show-prices-on-your-website"]
 faq:
   - q: "What should a salon website include?"
@@ -16,6 +14,8 @@ faq:
     a: "For most salons, yes. Many clients prefer booking online, often outside opening hours. Make the booking button easy to find on every page, and check the booking tool works well on a phone."
   - q: "Do beauty businesses in Wales need a licence?"
     a: "Some do. Since 29 November 2024, practitioners in Wales performing special procedures such as tattooing, body piercing, electrolysis and acupuncture need a licence, and premises need approval. Check the Welsh Government's guidance if you offer these."
+published: "2026-12-05"
+updated: "2026-12-05"
 ---
 Most salon clients have already decided they want a cut, a colour or a treatment. What they're choosing is where.
 
