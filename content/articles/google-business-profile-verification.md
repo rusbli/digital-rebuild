@@ -6,8 +6,6 @@ slug: "google-business-profile-verification"
 category: "getting-found"
 primaryKeyword: "google business profile verification"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-06"
 related: ["google-business-profile-for-trades", "google-business-profile-suspended", "how-to-show-up-in-near-me-searches"]
 faq:
   - q: "How do I verify my Google Business Profile?"
@@ -16,6 +14,8 @@ faq:
     a: "Generally not. Google's help pages say verification methods are determined automatically. You may be offered more than one option, but you can't request a specific method that isn't offered."
   - q: "What do I need to show in a Google Business Profile video verification?"
     a: "Typically evidence that your business exists at the location and that you manage it, such as your signage or branded vehicle, your premises or equipment, and something showing you have access, like unlocking the door or a business document. Follow the on-screen instructions for your profile."
+published: "2026-12-06"
+updated: "2026-12-06"
 ---
 You've set up your Google Business Profile. Name, category, phone number, service area, photos. Then you hit the wall: "Get verified".
 
