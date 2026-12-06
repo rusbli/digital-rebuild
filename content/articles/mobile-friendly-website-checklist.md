@@ -6,8 +6,6 @@ slug: "mobile-friendly-website-checklist"
 category: "more-enquiries"
 primaryKeyword: "mobile friendly website checklist"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-06"
 related: ["how-fast-should-a-website-load", "contact-form-that-gets-filled-in", "website-not-getting-enquiries"]
 faq:
   - q: "How do I check if my website is mobile-friendly?"
@@ -16,6 +14,8 @@ faq:
     a: "Layouts that work on a wide screen can squash, overlap or force sideways scrolling on a narrow one. Text may be too small, buttons too close together, and pop-ups may cover the whole screen."
   - q: "Does a mobile-friendly website help with Google?"
     a: "Google mainly uses the mobile version of a site for indexing and ranking, so it needs to work well and include your important content on mobile. More importantly, mobile visitors are often the people ready to call you."
+published: "2026-12-06"
+updated: "2026-12-06"
 ---
 Here's an uncomfortable test. Pick up your phone, open your own website, and try to call yourself using only what's on the screen.
 
