@@ -6,8 +6,6 @@ slug: "get-recommended-by-ai-search"
 category: "getting-found"
 primaryKeyword: "how to get chatgpt to recommend my business"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-07"
 related: ["google-search-console-for-small-business", "how-to-show-up-in-near-me-searches", "page-titles-and-meta-descriptions"]
 faq:
   - q: "How do I get my business to show up in AI Overviews?"
@@ -16,6 +14,8 @@ faq:
     a: "There's no legitimate way to pay for organic recommendations in AI answers. Be wary of anyone selling guaranteed AI recommendations. Focus on being clearly described and well regarded across the web."
   - q: "Is SEO still worth it if people use AI search?"
     a: "Yes. AI search tools often draw on web pages and business listings to answer questions, and Google says its AI features rely on the same pages that appear in search. A clear, well-structured website helps you in both."
+published: "2026-12-07"
+updated: "2026-12-07"
 ---
 More and more people don't type "plumber Penarth" into Google any more. They ask.
 
