@@ -6,8 +6,6 @@ slug: "wordpress-for-small-business"
 category: "costs-and-planning"
 primaryKeyword: "is wordpress good for small business"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-07"
 related: ["wix-squarespace-or-custom-website", "website-care-plan-cost", "free-website-vs-paid-website"]
 faq:
   - q: "Is WordPress free?"
@@ -16,6 +14,8 @@ faq:
     a: "Yes. WordPress, its theme and its plugins all receive updates, including security updates. Keeping them up to date, with backups in place, is an ongoing job, either for you or for someone you pay."
   - q: "Is WordPress better for SEO?"
     a: "Not automatically. Google ranks pages on usefulness and relevance, not on the software behind them. WordPress makes some SEO tasks easy with plugins, but a well-built site on any platform can do well."
+published: "2026-12-07"
+updated: "2026-12-07"
 ---
 Ask around and someone will tell you WordPress is the only sensible choice for a business website. Someone else will tell you it's a nightmare of updates and hacks.
 
