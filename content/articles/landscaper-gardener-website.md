@@ -6,8 +6,6 @@ slug: "landscaper-gardener-website"
 category: "more-enquiries"
 primaryKeyword: "landscaping website"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-08"
 related: ["builder-website-what-to-include", "photos-for-your-website-with-a-phone", "services-page-that-gets-enquiries"]
 faq:
   - q: "What should a landscaping website include?"
@@ -16,6 +14,8 @@ faq:
     a: "Yes, if you offer both. Regular garden maintenance and one-off landscaping projects attract different customers with different questions, so separate pages help each find what they need."
   - q: "How can a landscaper get more enquiries in winter?"
     a: "Use your website to encourage planning ahead. Winter is when many people plan spring and summer projects, so make it easy to book a design visit or quote for later in the year."
+published: "2026-12-08"
+updated: "2026-12-08"
 ---
 Landscaping and gardening are about as visual as trades get. A customer can't picture a new patio, a raised bed or a reshaped lawn from a description. They need to see it.
 
