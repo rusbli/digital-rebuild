@@ -6,8 +6,6 @@ slug: "website-says-not-secure"
 category: "costs-and-planning"
 primaryKeyword: "website says not secure"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-08"
 related: ["web-designer-disappeared", "website-care-plan-cost", "signs-your-website-needs-a-rebuild"]
 faq:
   - q: "What does 'Not secure' mean on my website?"
@@ -16,6 +14,8 @@ faq:
     a: "Basic certificates can be free. Let's Encrypt, a non-profit certificate authority, provides free certificates, and many hosting companies include them. Paid certificates exist but most small business websites don't need them."
   - q: "Will fixing 'Not secure' affect my Google rankings?"
     a: "Using HTTPS is part of Google's page experience considerations, but the bigger benefit is trust. Make sure old HTTP addresses redirect permanently to the HTTPS versions so nothing is lost."
+published: "2026-12-08"
+updated: "2026-12-08"
 ---
 A customer clicks through to your website and the address bar says "Not secure".
 
