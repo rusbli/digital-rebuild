@@ -6,8 +6,6 @@ slug: "has-my-web-designer-done-the-seo"
 category: "getting-found"
 primaryKeyword: "how to check website seo basics"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-09"
 related: ["page-titles-and-meta-descriptions", "google-search-console-for-small-business", "website-says-not-secure"]
 faq:
   - q: "What are the basic SEO things every website should have?"
@@ -16,6 +14,8 @@ faq:
     a: "Search Google for site: followed by your domain, for example site:yourbusiness.co.uk. For more detail, Google Search Console's Pages report shows which pages are indexed and why others aren't."
   - q: "Should SEO be included in a website build?"
     a: "The basics should be. Setting page titles, making the site indexable and mobile-friendly, and setting up Search Console are part of building a website properly. Ongoing work to rank for competitive searches is a separate, bigger job."
+published: "2026-12-09"
+updated: "2026-12-09"
 ---
 "Don't worry, it's all SEO optimised."
 
