@@ -6,8 +6,6 @@ slug: "describing-your-services-in-plain-english"
 category: "more-enquiries"
 primaryKeyword: "website copy for tradesmen"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-09"
 related: ["services-page-that-gets-enquiries", "about-page-for-small-business", "get-recommended-by-ai-search"]
 faq:
   - q: "How do I write about my business if I'm not a writer?"
@@ -16,6 +14,8 @@ faq:
     a: "Use the words customers use first, and add the trade term alongside if it helps. For example, 'fuse box (consumer unit)'. Customers search in everyday language."
   - q: "Should I write my own website copy or hire someone?"
     a: "You know your work best, so your own words are a great starting point. A good copywriter or web designer can then tidy them up. Avoid paying for polished text that sounds like every other business."
+published: "2026-12-09"
+updated: "2026-12-09"
 ---
 Read a few trade websites in a row and you'll notice something odd. They all say the same thing.
 
