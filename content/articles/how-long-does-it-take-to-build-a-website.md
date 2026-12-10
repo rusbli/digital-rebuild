@@ -6,8 +6,6 @@ slug: "how-long-does-it-take-to-build-a-website"
 category: "costs-and-planning"
 primaryKeyword: "how long does it take to build a website"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-10"
 related: ["hiring-a-web-designer-cardiff", "small-business-website-cost-uk", "describing-your-services-in-plain-english"]
 faq:
   - q: "How long does a small business website take to build?"
@@ -16,6 +14,8 @@ faq:
     a: "Most often, waiting for content: text, photos, prices and logins. Other common causes are changing the brief part-way through, slow feedback on designs, and domain or hosting access problems."
   - q: "How long does it take for a new website to appear on Google?"
     a: "It varies. Google says some changes take effect within hours and others can take months. Setting up Search Console and submitting a sitemap helps Google find new pages."
+published: "2026-12-10"
+updated: "2026-12-10"
 ---
 You've decided to get a new website. The obvious next question: how long will it take?
 
