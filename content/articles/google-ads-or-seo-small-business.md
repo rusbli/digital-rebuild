@@ -6,8 +6,6 @@ slug: "google-ads-or-seo-small-business"
 category: "getting-found"
 primaryKeyword: "google ads or seo for small business"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-10"
 related: ["how-to-show-up-in-near-me-searches", "has-my-web-designer-done-the-seo", "google-analytics-for-small-business"]
 faq:
   - q: "Is Google Ads worth it for a small business?"
@@ -16,6 +14,8 @@ faq:
     a: "It varies. Google says some changes take effect within hours and others can take months. SEO is usually a slower, longer-term investment than ads."
   - q: "Can I do both Google Ads and SEO?"
     a: "Yes, and many businesses do. Ads can bring in enquiries quickly while SEO builds longer-term visibility. Make sure your website turns visitors into enquiries first, or both will underperform."
+published: "2026-12-10"
+updated: "2026-12-10"
 ---
 You want more customers from Google. There are two main ways to get them.
 
