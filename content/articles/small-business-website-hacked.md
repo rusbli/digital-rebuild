@@ -6,8 +6,6 @@ slug: "small-business-website-hacked"
 category: "costs-and-planning"
 primaryKeyword: "small business website hacked"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-11"
 related: ["website-says-not-secure", "website-care-plan-cost", "wordpress-for-small-business"]
 faq:
   - q: "How do I know if my website has been hacked?"
@@ -16,6 +14,8 @@ faq:
     a: "A clean backup can help, but only if you also fix how the hacker got in. Otherwise the site can be compromised again. Change passwords and update or remove vulnerable software as part of the clean-up."
   - q: "How do I remove a Google 'This site may be hacked' warning?"
     a: "Clean the site, fix the vulnerability, then use the Security Issues report in Google Search Console to request a review once the whole site is clean."
+published: "2026-12-11"
+updated: "2026-12-11"
 ---
 It often starts with a message from a customer. "Your website's showing something odd." Or you search for your business and see strange pages listed, in another language, selling things you've never heard of.
 
