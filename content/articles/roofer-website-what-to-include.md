@@ -6,8 +6,6 @@ slug: "roofer-website-what-to-include"
 category: "more-enquiries"
 primaryKeyword: "roofing website"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-11"
 related: ["builder-website-what-to-include", "electrician-website-what-to-include", "photos-for-your-website-with-a-phone"]
 faq:
   - q: "What should a roofing company website include?"
@@ -16,6 +14,8 @@ faq:
     a: "Show real photos of your work, explain what you found and how you fixed it, offer clear written quotes, list any guarantees and insurance, and show genuine reviews. Many homeowners worry about being overcharged for work they can't see."
   - q: "Should roofers show photos of the damage they find?"
     a: "Yes, with the customer's permission and without identifying details. Showing what you found and how you fixed it helps homeowners understand the work and trust your diagnosis."
+published: "2026-12-11"
+updated: "2026-12-11"
 ---
 Roofing has a trust problem that most trades don't.
 
