@@ -6,8 +6,6 @@ slug: "wrong-business-information-on-google"
 category: "getting-found"
 primaryKeyword: "wrong business information on google"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-12"
 related: ["google-business-profile-verification", "local-business-directories-uk", "google-business-profile-for-trades"]
 faq:
   - q: "Why is Google showing the wrong hours for my business?"
@@ -16,6 +14,8 @@ faq:
     a: "People can suggest edits to business listings on Google Maps. If you've claimed and verified your profile, you can review and manage your information, so check it regularly."
   - q: "How do I fix a 'permanently closed' label on Google?"
     a: "If you manage the profile, check its status and reopen it in your Business Profile settings. If you don't manage it, claim or request access to the profile first, then correct it."
+published: "2026-12-12"
+updated: "2026-12-12"
 ---
 A customer turns up on a Sunday and finds you closed. Google said you were open.
 
