@@ -6,8 +6,6 @@ slug: "show-google-reviews-on-your-website"
 category: "more-enquiries"
 primaryKeyword: "show google reviews on website"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-12"
 related: ["how-to-get-more-google-reviews", "responding-to-a-bad-google-review", "how-fast-should-a-website-load"]
 faq:
   - q: "Can I put my Google reviews on my website?"
@@ -16,6 +14,8 @@ faq:
     a: "It can save time, but some widgets slow pages down or add cookies. Check speed and privacy before adding one. Quoting a few hand-picked reviews with a link is lightweight and often just as effective."
   - q: "Can I edit a customer's review before putting it on my website?"
     a: "You can shorten it if you keep the meaning, but never change what the customer said or make it sound more positive. If in doubt, quote it in full."
+published: "2026-12-12"
+updated: "2026-12-12"
 ---
 You've worked hard to collect Google reviews. They sit on your Business Profile, doing a great job for anyone who finds you on Google Maps.
 
