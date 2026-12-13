@@ -6,8 +6,6 @@ slug: "one-page-website-or-multi-page"
 category: "costs-and-planning"
 primaryKeyword: "one page website small business"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-13"
 related: ["small-business-website-cost-uk", "services-page-that-gets-enquiries", "location-pages-for-every-town"]
 faq:
   - q: "Is a one-page website good for SEO?"
@@ -16,6 +14,8 @@ faq:
     a: "Many small businesses start with three to five: a home page, one or two service pages, an about page and a contact page. Add pages when you have something genuinely different to say, such as a new service."
   - q: "Can I start with one page and add more later?"
     a: "Yes, if the website is built in a way that makes adding pages easy. Ask your designer about this before you start."
+published: "2026-12-13"
+updated: "2026-12-13"
 ---
 A one-page website is exactly what it sounds like. Everything on a single, scrolling page: what you do, your services, a bit about you, some reviews and a contact form.
 
