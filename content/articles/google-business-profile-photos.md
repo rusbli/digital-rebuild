@@ -6,8 +6,6 @@ slug: "google-business-profile-photos"
 category: "getting-found"
 primaryKeyword: "google business profile photos"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-13"
 related: ["photos-for-your-website-with-a-phone", "google-business-profile-for-trades", "wrong-business-information-on-google"]
 faq:
   - q: "What photos should I add to my Google Business Profile?"
@@ -16,6 +14,8 @@ faq:
     a: "Adding new photos regularly, such as after good jobs or when something changes, keeps your profile current. There's no fixed rule; aim for real, recent photos rather than a big batch once a year."
   - q: "Can customers add photos to my Google Business Profile?"
     a: "Yes, customers can add photos to business listings. If a customer photo breaks Google's policies, you can report it."
+published: "2026-12-13"
+updated: "2026-12-13"
 ---
 When someone compares local businesses on Google Maps, what do they look at first?
 
