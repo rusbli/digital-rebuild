@@ -6,8 +6,6 @@ slug: "website-terms-and-conditions-uk"
 category: "costs-and-planning"
 primaryKeyword: "what legal information must a business website show uk"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-14"
 related: ["privacy-policy-small-business-website", "do-i-need-a-cookie-banner", "business-email-with-your-own-domain"]
 faq:
   - q: "What must a limited company show on its website?"
@@ -16,6 +14,8 @@ faq:
     a: "If you sell goods or services online, you'll need clear terms for those sales, and consumers have specific rights. A brochure site that doesn't sell online doesn't usually need website terms, but clear information about your business and a privacy notice are still important."
   - q: "Do sole traders need to show their name on their website?"
     a: "If you trade under a business name that isn't your own name, there are rules about showing your name and an address for documents to be served. GOV.UK's guidance on running a sole trader business explains this."
+published: "2026-12-14"
+updated: "2026-12-14"
 ---
 Most small business owners worry about the wrong legal bits of their website.
 
