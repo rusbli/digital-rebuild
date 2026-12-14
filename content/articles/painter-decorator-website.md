@@ -6,8 +6,6 @@ slug: "painter-decorator-website"
 category: "more-enquiries"
 primaryKeyword: "painter and decorator website"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-14"
 related: ["photos-for-your-website-with-a-phone", "show-google-reviews-on-your-website", "should-you-show-prices-on-your-website"]
 faq:
   - q: "What should a painter and decorator's website include?"
@@ -16,6 +14,8 @@ faq:
     a: "Day rates, typical prices for common jobs like a single room, or a clear explanation of how you quote. Mention what's included, such as preparation, materials and tidying up."
   - q: "How can decorators stand out online?"
     a: "Show the quality of your preparation and finish in close-up photos, explain how you protect people's homes, and collect reviews that mention tidiness and reliability."
+published: "2026-12-14"
+updated: "2026-12-14"
 ---
 Painting and decorating is one of those jobs where everybody thinks they could do it themselves, until they try.
 
