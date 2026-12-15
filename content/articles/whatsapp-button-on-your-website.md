@@ -6,8 +6,6 @@ slug: "whatsapp-button-on-your-website"
 category: "more-enquiries"
 primaryKeyword: "whatsapp button on website"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-15"
 related: ["contact-form-that-gets-filled-in", "mobile-friendly-website-checklist", "privacy-policy-small-business-website"]
 faq:
   - q: "How do I add a WhatsApp button to my website?"
@@ -16,6 +14,8 @@ faq:
     a: "A separate business number, ideally with the WhatsApp Business app, keeps work and personal messages apart and lets you set greeting and away messages."
   - q: "Do I need to mention WhatsApp in my privacy notice?"
     a: "If customers send personal information through WhatsApp, it's sensible to mention it in your privacy notice, alongside your other contact methods."
+published: "2026-12-15"
+updated: "2026-12-15"
 ---
 Some customers love the phone. Some love forms. And a growing number would much rather send a quick message, with a photo, and get a reply when you're free.
 
