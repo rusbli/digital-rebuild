@@ -6,8 +6,6 @@ slug: "google-business-profile-posts"
 category: "getting-found"
 primaryKeyword: "google business profile posts"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-15"
 related: ["google-business-profile-photos", "google-business-profile-for-trades", "how-to-show-up-in-near-me-searches"]
 faq:
   - q: "What can I post on my Google Business Profile?"
@@ -16,6 +14,8 @@ faq:
     a: "According to Google's help pages, posts older than six months are archived unless they have a date range set. Offers and events use the dates you give them."
   - q: "Do Google Business Profile posts help ranking?"
     a: "Google hasn't said posts directly improve ranking. Their main value is giving people who view your profile current, useful information and a reason to get in touch."
+published: "2026-12-15"
+updated: "2026-12-15"
 ---
 Google Business Profiles have a feature many small businesses never use: posts.
 
