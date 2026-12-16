@@ -6,8 +6,6 @@ slug: "local-press-coverage-for-small-business"
 category: "getting-found"
 primaryKeyword: "how to get local press coverage small business"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-16"
 related: ["local-business-directories-uk", "how-to-show-up-in-near-me-searches", "get-recommended-by-ai-search"]
 faq:
   - q: "How do I get my business in the local paper?"
@@ -16,6 +14,8 @@ faq:
     a: "It can help. Google says prominence, how well known a business is, draws on information from across the web, including links and articles. Coverage also builds trust with customers who see it."
   - q: "Should I pay for local press coverage?"
     a: "Paid features and adverts are a different thing from news coverage. If you pay for a link placed to influence rankings, that can break Google's spam policies. Focus on earning coverage with genuine stories."
+published: "2026-12-16"
+updated: "2026-12-16"
 ---
 A mention in the local paper or on a local news website does something an advert can't. It's someone else saying you're worth knowing about.
 
