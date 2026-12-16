@@ -6,8 +6,6 @@ slug: "how-to-brief-a-web-designer"
 category: "costs-and-planning"
 primaryKeyword: "website brief template"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-16"
 related: ["hiring-a-web-designer-cardiff", "how-long-does-it-take-to-build-a-website", "one-page-website-or-multi-page"]
 faq:
   - q: "What should a website brief include?"
@@ -16,6 +14,8 @@ faq:
     a: "It helps a lot. Even a one-page brief means quotes are based on the same information, so you can compare them fairly, and the designer understands what success looks like."
   - q: "Should I tell a web designer my budget?"
     a: "Yes. A budget lets the designer suggest what's realistic and avoids quotes that are far too big or too small. You can ask for options at different price points."
+published: "2026-12-16"
+updated: "2026-12-16"
 ---
 "I just need a website."
 
