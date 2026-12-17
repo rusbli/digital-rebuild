@@ -6,8 +6,6 @@ slug: "should-i-use-ai-to-write-my-website"
 category: "costs-and-planning"
 primaryKeyword: "should i use ai to write my website"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-17"
 related: ["describing-your-services-in-plain-english", "get-recommended-by-ai-search", "how-to-brief-a-web-designer"]
 faq:
   - q: "Does Google penalise AI-written content?"
@@ -16,6 +14,8 @@ faq:
     a: "You can use it to help draft, edit and organise ideas. But check every fact, add your own specific details and experience, and rewrite anything that sounds generic before publishing."
   - q: "What's wrong with AI-written website text?"
     a: "Often nothing technically. The problem is that it tends to be generic, can include made-up facts, and sounds like every other business using the same tools. Customers choose businesses that sound specific and real."
+published: "2026-12-17"
+updated: "2026-12-17"
 ---
 You can now ask an AI tool to "write a homepage for a plumber in Barry" and get something back in seconds. It'll be grammatically perfect, nicely structured, and full of phrases like "reliable, professional service you can trust".
 
