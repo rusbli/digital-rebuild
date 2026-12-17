@@ -6,8 +6,6 @@ slug: "personal-trainer-website"
 category: "more-enquiries"
 primaryKeyword: "personal trainer website"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-17"
 related: ["online-booking-for-small-business", "about-page-for-small-business", "should-you-show-prices-on-your-website"]
 faq:
   - q: "What should a personal trainer's website include?"
@@ -16,6 +14,8 @@ faq:
     a: "Usually, yes. Showing session or package prices helps people decide whether to get in touch. If prices vary, show starting prices and what's included."
   - q: "Can personal trainers show client results on their website?"
     a: "Only with clients' clear permission, and only genuine results. Avoid exaggerated claims or promising specific outcomes, because results vary from person to person."
+published: "2026-12-17"
+updated: "2026-12-17"
 ---
 People rarely hire a personal trainer on a whim. Usually they've been thinking about it for months. They're a bit nervous: about cost, about whether they'll be judged, about whether it'll work for them.
 
