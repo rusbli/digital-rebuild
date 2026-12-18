@@ -6,8 +6,6 @@ slug: "how-to-get-links-to-your-local-business-website"
 category: "getting-found"
 primaryKeyword: "how to get links to your website local business"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-18"
 related: ["local-press-coverage-for-small-business", "local-business-directories-uk", "has-my-web-designer-done-the-seo"]
 faq:
   - q: "Do backlinks matter for local businesses?"
@@ -16,6 +14,8 @@ faq:
     a: "No. Google's spam policies describe buying or selling links to manipulate rankings as link spam. It can harm your visibility rather than help it."
   - q: "What are good link sources for a local business?"
     a: "Suppliers' 'where to buy' or 'approved installer' pages, trade body directories, local news, community groups and events you support, local business networks, and partners you genuinely work with."
+published: "2026-12-18"
+updated: "2026-12-18"
 ---
 You've probably had the emails. "We can get you 500 high-quality backlinks for £49."
 
