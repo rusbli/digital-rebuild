@@ -6,8 +6,6 @@ slug: "qr-codes-for-small-business"
 category: "more-enquiries"
 primaryKeyword: "qr code for business"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-18"
 related: ["how-to-get-more-google-reviews", "services-page-that-gets-enquiries", "mobile-friendly-website-checklist"]
 faq:
   - q: "What should a business QR code link to?"
@@ -16,6 +14,8 @@ faq:
     a: "Many are. For a QR code that links to a fixed web address, a free generator is usually fine. Be careful with 'dynamic' QR codes from services that may stop working if you stop paying."
   - q: "How big should a QR code be?"
     a: "Big enough to scan comfortably from where people will be standing. A code on a business card can be small; a code on a van or sign needs to be much larger. Test it from a realistic distance before printing."
+published: "2026-12-18"
+updated: "2026-12-18"
 ---
 QR codes had a slow start, then everyone learned to use them for menus and tickets. Now most people know what to do when they see one: point the camera, tap the link.
 
