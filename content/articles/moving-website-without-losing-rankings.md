@@ -6,8 +6,6 @@ slug: "moving-website-without-losing-rankings"
 category: "getting-found"
 primaryKeyword: "change website without losing google rankings"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-19"
 related: ["signs-your-website-needs-a-rebuild", "google-search-console-for-small-business", "web-designer-disappeared"]
 faq:
   - q: "Will a new website affect my Google rankings?"
@@ -16,6 +14,8 @@ faq:
     a: "A permanent redirect that sends visitors and search engines from an old web address to a new one. Google's guidance on site moves recommends permanent redirects when URLs change."
   - q: "How long does it take Google to recognise a moved website?"
     a: "It varies. Google's site move guidance says it can take time for Google to process a move, so expect some fluctuation and check Search Console in the weeks afterwards."
+published: "2026-12-19"
+updated: "2026-12-19"
 ---
 You're getting a new website. Maybe a new designer, a new platform, or even a new domain name.
 
