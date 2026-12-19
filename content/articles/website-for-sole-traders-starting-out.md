@@ -6,8 +6,6 @@ slug: "website-for-sole-traders-starting-out"
 category: "costs-and-planning"
 primaryKeyword: "website for sole trader"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-19"
 related: ["free-website-vs-paid-website", "choosing-a-domain-name-uk", "one-page-website-or-multi-page"]
 faq:
   - q: "Does a sole trader need a website?"
@@ -16,6 +14,8 @@ faq:
     a: "What you do, where you work, how to contact you, a little about you, some photos of your work and, as soon as you have them, genuine reviews. Three to five clear pages is plenty to start."
   - q: "How much should a new sole trader spend on a website?"
     a: "Enough to look professional and be found, without stretching your budget. Compare options over three years, including yearly costs, and remember free foundations like a Google Business Profile."
+published: "2026-12-19"
+updated: "2026-12-19"
 ---
 You've done it. You've gone self-employed. You've told HMRC, got the van sorted and told everyone you know.
 
