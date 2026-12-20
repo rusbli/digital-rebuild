@@ -6,8 +6,6 @@ slug: "driving-instructor-website"
 category: "more-enquiries"
 primaryKeyword: "driving instructor website"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-20"
 related: ["online-booking-for-small-business", "should-you-show-prices-on-your-website", "personal-trainer-website"]
 faq:
   - q: "What should a driving instructor's website include?"
@@ -16,6 +14,8 @@ faq:
     a: "Yes. Learners and parents want to know whether you're a fully qualified approved driving instructor or a trainee. GOV.UK explains that qualified instructors display a green badge and trainees a pink one while giving paid lessons."
   - q: "Should driving instructors show pass rates?"
     a: "Only if they're accurate and you can explain how they're calculated. Misleading pass rates damage trust. Genuine reviews from recent pupils are often more persuasive."
+published: "2026-12-20"
+updated: "2026-12-20"
 ---
 Choosing a driving instructor is a slightly unusual decision. Often two people are making it: the learner, and a parent who's paying.
 
