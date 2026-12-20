@@ -6,8 +6,6 @@ slug: "website-accessibility-small-business"
 category: "more-enquiries"
 primaryKeyword: "website accessibility small business uk"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-20"
 related: ["mobile-friendly-website-checklist", "photos-for-your-website-with-a-phone", "contact-form-that-gets-filled-in"]
 faq:
   - q: "Do small business websites have to be accessible in the UK?"
@@ -16,6 +14,8 @@ faq:
     a: "The Web Content Accessibility Guidelines are an international standard for making websites accessible. They're widely used as a benchmark for what an accessible website looks like."
   - q: "What are the easiest accessibility fixes for a small website?"
     a: "Good colour contrast, readable text sizes, descriptive alt text on images, clear link text, labelled form fields, and making sure the site can be used with a keyboard."
+published: "2026-12-20"
+updated: "2026-12-20"
 ---
 Imagine trying to book a plumber when you can't easily read small grey text. Or when you use a screen reader that announces every image as "image". Or when you can't use a mouse, and the contact form won't let you tab through it.
 
