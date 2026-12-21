@@ -6,8 +6,6 @@ slug: "how-long-does-seo-take"
 category: "getting-found"
 primaryKeyword: "how long does seo take for a small business"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-21"
 related: ["google-ads-or-seo-small-business", "google-search-console-for-small-business", "how-to-get-links-to-your-local-business-website"]
 faq:
   - q: "How long does it take to rank on Google?"
@@ -16,6 +14,8 @@ faq:
     a: "Look at trends over months in Google Search Console: more impressions, more clicks, and more searches for what you do and where. Then check whether enquiries from Google are increasing."
   - q: "Can anyone guarantee first-page Google rankings?"
     a: "No. Nobody controls Google's results, and Google says there's no way to request or pay for a better ranking in its local results. Be cautious of anyone promising guaranteed positions."
+published: "2026-12-21"
+updated: "2026-12-21"
 ---
 "How long until I'm on the first page of Google?"
 
