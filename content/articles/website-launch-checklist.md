@@ -6,8 +6,6 @@ slug: "website-launch-checklist"
 category: "costs-and-planning"
 primaryKeyword: "website launch checklist"
 author: "Russell Blight"
-status: "draft"
-scheduled: "2026-12-21"
 related: ["moving-website-without-losing-rankings", "has-my-web-designer-done-the-seo", "website-terms-and-conditions-uk"]
 faq:
   - q: "What should I check before launching a website?"
@@ -16,6 +14,8 @@ faq:
     a: "Submit your sitemap in Google Search Console, update your Google Business Profile and other listings with the new address, test your contact form again, and check Search Console over the following weeks."
   - q: "Who is responsible for checking the website before launch?"
     a: "Your designer should check the technical side, but you know your business best. Check the content, prices, phone numbers and forms yourself before it goes live."
+published: "2026-12-21"
+updated: "2026-12-21"
 ---
 Launch day for a new website is exciting. It's also when little mistakes slip through: a phone number with a digit wrong, a contact form that sends to nowhere, a page still saying "Lorem ipsum".
 
